@@ -98,7 +98,6 @@ export default function Home() {
         <Link href="/students" className="block text-center bg-slate-900 text-white py-4 rounded-3xl font-black mt-6 shadow-lg">
           View All Students →
         </Link>
-        <p className="text-center text-slate-500 text-xs mt-4 font-medium">Made with 💛 by Bebe</p>
       </div>
     </div>
   );
