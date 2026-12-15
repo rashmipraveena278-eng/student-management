@@ -156,7 +156,6 @@ export default function StudentsPage() {
             </div>
           ))}
         </div>
-        <p className="text-center text-slate-500 text-xs mt-8 font-medium">Made with 💛 by Bebe</p>
       </div>
     </div>
   );
